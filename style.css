@@ -1,0 +1,40 @@
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080d1c;color:#e8ecf8;font-family:Segoe UI,Arial,sans-serif;padding:18px;max-width:1100px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:10px}
+h1{font-size:24px}
+#mkt{padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px}
+.open{background:#0f3d24;color:#35e08a}
+.closed{background:#4a1522;color:#ff6b86}
+.panel{background:#111a33;border:1px solid #223058;border-radius:16px;padding:16px;margin-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.f{display:flex;flex-direction:column;gap:4px;font-size:12px;color:#8fa0d0}
+select,input{background:#0b1226;color:#e8ecf8;border:1px solid #2a3a6a;border-radius:10px;padding:11px 12px;font-size:15px;min-width:150px}
+button{background:linear-gradient(135deg,#3b6cff,#7a4dff);color:#fff;border:none;border-radius:10px;padding:13px 28px;font-size:16px;font-weight:800;cursor:pointer}
+button:disabled{opacity:.5;cursor:wait}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+h2{font-size:12px;color:#8fa0d0;margin-bottom:12px;text-transform:uppercase;letter-spacing:1.5px}
+.signal{font-size:46px;font-weight:900;text-align:center;padding:22px 10px;border-radius:14px;margin-bottom:12px}
+.UP{background:#0f3d24;color:#35e08a}
+.DOWN{background:#4a1522;color:#ff6b86}
+.AVOID{background:#3d3410;color:#ffc94d}
+.CLOSED{background:#2a2f45;color:#b8c3ea;font-size:34px}
+.meter{height:14px;background:#1b2547;border-radius:7px;overflow:hidden;margin:8px 0}
+.meter div{height:100%;width:0;background:linear-gradient(90deg,#ff6b86,#ffc94d,#35e08a);transition:width .5s}
+ul{list-style:none;font-size:14px;line-height:1.9}
+.tag{display:inline-block;padding:4px 10px;border-radius:8px;font-size:13px;margin:3px}
+.bull{background:#0f3d24;color:#35e08a}.bear{background:#4a1522;color:#ff6b86}.neut{background:#2a3358;color:#b8c3ea}
+.note{font-size:12px;color:#8fa0d0;margin-top:8px;line-height:1.6}
+
+body{max-width:1200px;padding:24px;background:radial-gradient(ellipse at top,#182b42,#080e19 65%);font-family:Inter,Segoe UI,Arial,sans-serif;min-height:100vh}
+header{margin-bottom:24px} h1{font-size:30px;letter-spacing:-1px}.panel{background:#101c2b;border-color:#26394c;padding:22px;box-shadow:0 12px 30px #0002}h2{color:#a8b9cc}.row{align-items:end}.f{flex:1;min-width:150px}select,input{width:100%;background:#0b1421;border-color:#34485d}button{transition:transform .15s,background .15s,box-shadow .15s}button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 6px 20px #20c8b52b}button:focus-visible{outline:2px solid #5eead4;outline-offset:3px}.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:8px}.pair-btn{background:#18283a;border:1px solid #34485d;color:#c5d3e3;font-size:13px;padding:12px 5px;border-radius:9px}.pair-btn[aria-pressed=true]{background:#123f42;border-color:#35d4be;color:#7af5df}.timer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:14px 0;padding:15px;border:1px solid #34485d;border-radius:12px;background:#0b1421}.timer strong{font-size:32px;font-variant-numeric:tabular-nums;color:#5eead4}.timer small{display:block;color:#a8b9cc;margin-top:5px}.timer-track{height:5px;background:#26394c;border-radius:8px;overflow:hidden;margin-bottom:18px}.timer-track div{height:100%;background:#35d4be;transition:width .25s}.signal{font-size:clamp(26px,4vw,46px)}#go{width:100%;margin:0 0 18px;background:linear-gradient(135deg,#087f83,#1363aa)}.grid{align-items:start}.signal-panel{border-color:#35586b}.selection{color:#a8b9cc;font-size:13px;margin-bottom:12px}@media(max-width:600px){body{padding:12px}.panel{padding:15px}.pairs{grid-template-columns:repeat(3,minmax(0,1fr))}.timer strong{font-size:26px}}
+
+[hidden]{display:none!important}.license-screen{min-height:calc(100vh - 48px);display:grid;place-items:center}.license-card{width:min(100%,440px);padding:32px;border:1px solid #34485d;border-radius:22px;background:#101c2b;box-shadow:0 24px 70px #0006;display:grid;gap:16px}.license-card h1{text-align:center;font-size:25px}.license-card p{text-align:center;color:#a8b9cc;line-height:1.5}.license-card label{font-size:13px;color:#a8b9cc}.license-card button{background:linear-gradient(135deg,#087f83,#1363aa)}.lock-icon{font-size:32px;text-align:center}.license-card #license-error{color:#ff6b86;min-height:24px}
+
+#license-logout{width:auto;padding:8px 14px;font-size:13px;background:#26394c;color:#fff} header{flex-wrap:wrap}
+
+/* AR Bot branding */
+.license-logo{display:block;width:108px;height:108px;margin:0 auto;filter:drop-shadow(0 8px 20px #35d4be26)}.brand{display:flex;align-items:center;gap:12px}.brand img{width:58px;height:58px;flex-shrink:0}.brand h1{margin:0}
+
+.timeframes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.tf-btn{width:100%}@media(max-width:480px){.timeframes{grid-template-columns:repeat(2,minmax(0,1fr))}}

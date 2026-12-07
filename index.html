@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AR Bot</title>
+<link rel="icon" type="image/svg+xml" href="ar-bot.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="license-screen" class="license-screen"><form id="license-form" class="license-card"><img class="license-logo" src="ar-bot.svg" alt="AR Bot logo"><h1>AR Bot</h1><p>Enter your license key to access the trading dashboard.</p><label for="license-key">License key</label><input id="license-key" type="password" required autocomplete="off" placeholder="Enter license key"><button type="submit">Unlock Dashboard</button><p id="license-error" role="alert"></p></form></section>
+<main id="dashboard" hidden>
+<header><div class="brand"><img src="ar-bot.svg" alt="AR Bot logo"><h1>AR Bot</h1></div><div id="mkt" class="closed">Checking market...</div><button id="license-logout" type="button">Log out</button></header>
+
+<div class="panel"><h2>Currency pairs</h2><div id="pairs" class="pairs" role="group" aria-label="Currency pairs"></div><input type="hidden" id="pair" value="EUR/USD"></div>
+<div class="panel"><h2>Timeframe</h2><div id="timeframes" class="timeframes" role="group" aria-label="Timeframe"><button type="button" class="pair-btn tf-btn" data-tf="1min" aria-pressed="true">1 minute</button><button type="button" class="pair-btn tf-btn" data-tf="5min" aria-pressed="false">5 minutes</button><button type="button" class="pair-btn tf-btn" data-tf="15min" aria-pressed="false">15 minutes</button><button type="button" class="pair-btn tf-btn" data-tf="30min" aria-pressed="false">30 minutes</button></div><input type="hidden" id="tf" value="1min"></div>
+<div class="panel"><div class="row">
+
+<div class="f">Minimum confidence %<input id="thr" type="number" value="70" min="50" max="95"></div>
+<div class="f">Twelve Data API key<input id="key" placeholder="paste key here"></div>
+
+</div></div>
+
+<div class="grid">
+<div class="panel signal-panel"><h2>Signal</h2><div class="selection" id="selection"></div><div class="timer"><div>Candle countdown<small id="timer-status">UTC interval estimate</small></div><strong id="countdown">--:--</strong></div><div class="timer-track"><div id="timer-progress"></div></div>
+<div id="sig" class="signal AVOID">--</div>
+<button id="go">Generate</button>
+<div>Confidence: <b id="conf">--</b>%</div>
+<div class="meter"><div id="bar"></div></div>
+<ul id="why"></ul></div>
+<div class="panel"><h2>Market state</h2><ul id="state"></ul><div id="pats"></div>
+<p class="note" id="age"></p></div>
+</div>
+
+<div class="panel"><h2>TradingView technical rating</h2><div id="tvw"></div></div>
+<p class="note">Educational tool. Confidence is a rule-based strength score, not a guaranteed win rate. Test on a demo account first.</p>
+</main>
+<script src="license.js"></script>
+</body>
+</html>
